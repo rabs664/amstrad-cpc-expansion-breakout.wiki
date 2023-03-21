@@ -4,6 +4,8 @@ As part of any build or debugging you often have to probe certain signals either
 
 The pins have all been traced and checked back to the pins on an Amstrad CPC 6128.
 
+Note there is no ESD protection and the headers connect directly to the expansion bus, so care should be taken at all times to prevent accidents.
+
 Digi-key parts list can be found at [Digi-key List](https://www.digikey.co.uk/en/mylists/list/QPKRIB14II)
 
 ![20230304_152610](https://user-images.githubusercontent.com/105534000/224494612-109577f0-76fe-4cf2-9300-f1e1733249db.jpg)
